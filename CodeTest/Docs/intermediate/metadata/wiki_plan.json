@@ -1,0 +1,88 @@
+{
+  "wiki_title": "项目代码知识库",
+  "navigation": [
+    {
+      "title": "项目总览",
+      "path": "overview.md",
+      "page_id": "overview"
+    },
+    {
+      "title": "架构与模块关系",
+      "path": "architecture.md",
+      "page_id": "architecture"
+    },
+    {
+      "title": "接口文档",
+      "path": "api/index.md",
+      "page_id": "api"
+    },
+    {
+      "title": "模块文档",
+      "children": [
+        {
+          "title": "CloudServer 模块",
+          "path": "modules/CloudServer.md",
+          "page_id": "module_CloudServer"
+        }
+      ]
+    },
+    {
+      "title": "依赖关系",
+      "path": "dependencies.md",
+      "page_id": "dependencies"
+    },
+    {
+      "title": "函数调用与引用",
+      "path": "function_refs.md",
+      "page_id": "function_refs"
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "overview",
+      "title": "项目总览",
+      "path": "overview.md",
+      "page_type": "overview"
+    },
+    {
+      "page_id": "architecture",
+      "title": "架构与模块关系",
+      "path": "architecture.md",
+      "page_type": "architecture"
+    },
+    {
+      "page_id": "api",
+      "title": "接口文档",
+      "path": "api/index.md",
+      "page_type": "api"
+    },
+    {
+      "page_id": "dependencies",
+      "title": "依赖关系",
+      "path": "dependencies.md",
+      "page_type": "dependencies"
+    },
+    {
+      "page_id": "function_refs",
+      "title": "函数调用与引用",
+      "path": "function_refs.md",
+      "page_type": "function_refs"
+    },
+    {
+      "page_id": "module_CloudServer",
+      "title": "CloudServer 模块",
+      "path": "modules/CloudServer.md",
+      "page_type": "module",
+      "module": "CloudServer",
+      "sections": [
+        "模块职责",
+        "关键文件",
+        "对外接口/路由",
+        "关键函数与类",
+        "函数调用与引用关系",
+        "依赖与协作",
+        "Evidence"
+      ]
+    }
+  ]
+}

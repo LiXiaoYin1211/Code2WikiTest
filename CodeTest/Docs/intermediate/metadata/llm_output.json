@@ -1,0 +1,62 @@
+{
+  "enabled": true,
+  "status": "generated",
+  "prompt_version": "code2doc-mvp-v2-final-doc",
+  "documents": {
+    "repository_analysis.md": {
+      "status": "generated"
+    },
+    "architecture.md": {
+      "status": "generated"
+    },
+    "api_reference.md": {
+      "status": "generated"
+    },
+    "dependencies.md": {
+      "status": "generated"
+    },
+    "modules/CloudServer.md": {
+      "status": "generated"
+    }
+  },
+  "errors": [],
+  "quality": {
+    "passed": true,
+    "average_score": 100.0,
+    "documents_checked": 6,
+    "missing_required_documents": [],
+    "total_issues": 0,
+    "results": [
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/api_reference.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/architecture.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/dependencies.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/index.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/modules/CloudServer.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/repository_analysis.md",
+        "score": 100,
+        "issues": []
+      }
+    ]
+  }
+}

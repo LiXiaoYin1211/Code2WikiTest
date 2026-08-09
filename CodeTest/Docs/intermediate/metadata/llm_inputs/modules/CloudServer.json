@@ -1,0 +1,2651 @@
+{
+  "module": {
+    "module": "CloudServer",
+    "files": [
+      {
+        "path": "CloudServer/Base/SingletonMeta.py",
+        "language": "Python",
+        "size": 379,
+        "sha256": "efe54e9b1a5260c8a2670e0c6a2675357e32b3b2759b424a64b3182045d0de66",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/__init__.py",
+        "language": "Python",
+        "size": 815,
+        "sha256": "9cec39ebf1a4f0c1dcfcbcc2b529d3ba43acceac025cd3323ed2f619e81e1aff",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/asset_cache_manager.py",
+        "language": "Python",
+        "size": 12887,
+        "sha256": "422a411f36115eb709607c1c1e394b9a73d1e51ed1c1baa46d44d7799f5350fd",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/asset_cache_models.py",
+        "language": "Python",
+        "size": 7808,
+        "sha256": "8b3fa83ad44a5deb76a59884f375072a0893e98d25c8b416eaf3080653b77250",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/asset_caption_generator.py",
+        "language": "Python",
+        "size": 37532,
+        "sha256": "a1d939ac7a5a578b6700757cfcd56a12c150f97b688e580cc1223270b240cd3b",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/async_task_manager.py",
+        "language": "Python",
+        "size": 15496,
+        "sha256": "f676409c1cd75921c55fb28c78d34af0f051794f0bece38b54aead7e404110be",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/base_models.py",
+        "language": "Python",
+        "size": 4170,
+        "sha256": "33d32d2807a71fbaccb48765caa35b21e4e63562fb6eda098c4161f51690c615",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/bge_reranker.py",
+        "language": "Python",
+        "size": 7894,
+        "sha256": "a1300005c1185ad89fafab0dfeb89f2988fc6aaa5e1402efc0798dc3102adf89",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/caption2index.py",
+        "language": "Python",
+        "size": 13096,
+        "sha256": "89cd10a41af3cb7e5aad43e105aa59f151b08d2251fde548ba7af7a8c6337f3b",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/db_config.py",
+        "language": "Python",
+        "size": 775,
+        "sha256": "9901bad324ec875d34dabee847bf03176e17008cb32cadc8334a0cc75e901d32",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "language": "Python",
+        "size": 6928,
+        "sha256": "137089b142121d7bd381c8e6732886f8621b322486bd52a454502c74532286cd",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/generate_asset_description_executor.py",
+        "language": "Python",
+        "size": 3761,
+        "sha256": "ad6186ca361264d3098a3c5ee805a5830bcacf67bea173e3ee62e01192dd0ad8",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/mock_asset_caption_generator.py",
+        "language": "Python",
+        "size": 8184,
+        "sha256": "1ab564e7ca9c7ff290800e18c04b8d62c6d015cdc1fdf5a17475526365354b9a",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/prompt_templates.py",
+        "language": "Python",
+        "size": 52064,
+        "sha256": "d2902c777929304d0d16356c458df5a77cee86a23c1b9a34c5b4981f48d18c8b",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/query_analyzer.py",
+        "language": "Python",
+        "size": 12938,
+        "sha256": "081c06a35399982b9bc6d7f6372f0a3e9d8146d33b3d780873441b37e84fcdbc",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/qwen_reranker.py",
+        "language": "Python",
+        "size": 8001,
+        "sha256": "e8ee8efd6829af0da65393a59ff7bb6898bf038345a2557d50d95776e6e9d2c1",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/search_core.py",
+        "language": "Python",
+        "size": 17643,
+        "sha256": "cbcc350e026a5ed968c89979e3dbb4b427793e71dfe001166155ebf210442ed3",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/search_user_asset_executor.py",
+        "language": "Python",
+        "size": 4782,
+        "sha256": "59ff55babcbfdaf66b30da75120700e0f34cd61218fad647e3a0fd2c0e9f3530",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/settings.py",
+        "language": "Python",
+        "size": 854,
+        "sha256": "51eded9a3f23ea27903f7b1c7fb10e1a9c9a79004f87c13b4ef5ddb2e0acfbf7",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/task_models.py",
+        "language": "Python",
+        "size": 3450,
+        "sha256": "fd37301df8950ec7f23e44da3b6df4f5774655c38b5cf7c035a58d6918b66fff",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/task_processor.py",
+        "language": "Python",
+        "size": 7433,
+        "sha256": "249a514652737db63425e372b6f9d7ea9f5cfb53aafafc5253c7fcf66d658535",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/text_encoder.py",
+        "language": "Python",
+        "size": 24364,
+        "sha256": "f3168c4aea5bf8a28039460801eab5e90c8b1e19b8eb3c2db85c3933bbbbd757",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Base/update_asset_index_executor.py",
+        "language": "Python",
+        "size": 3375,
+        "sha256": "59a20a8166cdd46690857cab2105249c5ef24b2cf49f0910d887ac409a385f77",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Service/__init__.py",
+        "language": "Python",
+        "size": 642,
+        "sha256": "156aba59a75c7760f984b78948ca6d49fa16aa90e901b4fb803d6fad180d3543",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Service/chat_service.py",
+        "language": "Python",
+        "size": 55261,
+        "sha256": "d685fe501904e2bec2f7c796b5ac17931346a0772f5531d350ddbd12105d4f0a",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/Service/update_asset_index_service.py",
+        "language": "Python",
+        "size": 10312,
+        "sha256": "224e27216d9a58dcaf61b34c1f855772ea58569db3e70d34a92284828b6f8789",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/cloud_server.py",
+        "language": "Python",
+        "size": 11946,
+        "sha256": "bb6d2c4149300a3aba2677492391daf642ecc7e4640d1a9387d8a5c0830e1a0b",
+        "is_test": false,
+        "is_config": false,
+        "module": "CloudServer"
+      },
+      {
+        "path": "CloudServer/test_cloud_server_api.py",
+        "language": "Python",
+        "size": 7166,
+        "sha256": "786f8b4b029b020932a7dc7e0f99f95a7ccec84852f1d4c6230ad38d6999820a",
+        "is_test": true,
+        "is_config": false,
+        "module": "CloudServer"
+      }
+    ],
+    "symbols": [
+      {
+        "name": "SingletonMeta",
+        "kind": "class",
+        "file": "CloudServer/Base/SingletonMeta.py",
+        "start_line": 3,
+        "end_line": 13,
+        "signature": "class SingletonMeta(type)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__call__",
+        "kind": "function",
+        "file": "CloudServer/Base/SingletonMeta.py",
+        "start_line": 7,
+        "end_line": 13,
+        "signature": "__call__(cls, *args, **kwargs)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AssetCacheManager",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 12,
+        "end_line": 282,
+        "signature": "class AssetCacheManager",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 13,
+        "end_line": 16,
+        "signature": "__init__(self, base_cache_dir)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_root_dir",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 18,
+        "end_line": 19,
+        "signature": "get_user_root_dir(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_desc_dir",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 21,
+        "end_line": 22,
+        "signature": "get_user_desc_dir(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_index_dir",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 24,
+        "end_line": 25,
+        "signature": "get_user_index_dir(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_staticmesh_file_path",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 27,
+        "end_line": 28,
+        "signature": "get_staticmesh_file_path(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_blueprint_file_path",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 30,
+        "end_line": 31,
+        "signature": "get_blueprint_file_path(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_animsequence_file_path",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 33,
+        "end_line": 34,
+        "signature": "get_animsequence_file_path(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_staticmesh_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 36,
+        "end_line": 39,
+        "signature": "get_staticmesh_asset(self, username, path)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_blueprint_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 41,
+        "end_line": 44,
+        "signature": "get_blueprint_asset(self, username, path)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_animsequence_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 46,
+        "end_line": 49,
+        "signature": "get_animsequence_asset(self, username, path)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 51,
+        "end_line": 55,
+        "signature": "get_asset(self, username, path)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_staticmesh_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 57,
+        "end_line": 61,
+        "signature": "add_staticmesh_asset(self, username, asset)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_blueprint_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 63,
+        "end_line": 67,
+        "signature": "add_blueprint_asset(self, username, asset)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_animsequence_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 69,
+        "end_line": 73,
+        "signature": "add_animsequence_asset(self, username, asset)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "save_user_cache",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 76,
+        "end_line": 87,
+        "signature": "save_user_cache(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_stats",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 89,
+        "end_line": 91,
+        "signature": "get_user_stats(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "clear_user_cache",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 93,
+        "end_line": 96,
+        "signature": "clear_user_cache(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_all_cached_users",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 98,
+        "end_line": 99,
+        "signature": "get_all_cached_users(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_ensure_user_cache_loaded",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 101,
+        "end_line": 104,
+        "signature": "_ensure_user_cache_loaded(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_load_user_cache_from_disk",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 106,
+        "end_line": 120,
+        "signature": "_load_user_cache_from_disk(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_load_staticmesh_file",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 122,
+        "end_line": 154,
+        "signature": "_load_staticmesh_file(self, username, file_path, user_cache)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_load_blueprint_file",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 156,
+        "end_line": 188,
+        "signature": "_load_blueprint_file(self, username, file_path, user_cache)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_load_animsequence_file",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 190,
+        "end_line": 222,
+        "signature": "_load_animsequence_file(self, username, file_path, user_cache)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_save_staticmesh_to_disk",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 224,
+        "end_line": 242,
+        "signature": "_save_staticmesh_to_disk(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_save_blueprint_to_disk",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 244,
+        "end_line": 262,
+        "signature": "_save_blueprint_to_disk(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_save_animsequence_to_disk",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "start_line": 264,
+        "end_line": 282,
+        "signature": "_save_animsequence_to_disk(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "StaticMeshAsset",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 10,
+        "end_line": 59,
+        "signature": "class StaticMeshAsset",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "to_dict",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 33,
+        "end_line": 34,
+        "signature": "to_dict(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "from_dict",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 37,
+        "end_line": 59,
+        "signature": "from_dict(cls, data)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "BlueprintAsset",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 63,
+        "end_line": 79,
+        "signature": "class BlueprintAsset",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "to_dict",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 69,
+        "end_line": 70,
+        "signature": "to_dict(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "from_dict",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 73,
+        "end_line": 79,
+        "signature": "from_dict(cls, data)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AnimSequenceAsset",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 82,
+        "end_line": 107,
+        "signature": "class AnimSequenceAsset",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "from_dict",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 95,
+        "end_line": 107,
+        "signature": "from_dict(cls, data)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AssetBucket",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 110,
+        "end_line": 156,
+        "signature": "class AssetBucket",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_staticmesh",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 115,
+        "end_line": 116,
+        "signature": "add_staticmesh(self, asset)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_blueprint",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 118,
+        "end_line": 119,
+        "signature": "add_blueprint(self, asset)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_animsequence",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 121,
+        "end_line": 122,
+        "signature": "add_animsequence(self, asset)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 124,
+        "end_line": 131,
+        "signature": "get_asset(self, path)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_staticmesh_count",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 133,
+        "end_line": 134,
+        "signature": "get_staticmesh_count(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_blueprint_count",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 136,
+        "end_line": 137,
+        "signature": "get_blueprint_count(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_animsequence_count",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 139,
+        "end_line": 140,
+        "signature": "get_animsequence_count(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_total_count",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 142,
+        "end_line": 143,
+        "signature": "get_total_count(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "to_jsonl_lines",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 145,
+        "end_line": 156,
+        "signature": "to_jsonl_lines(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "UserAssetCache",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 160,
+        "end_line": 189,
+        "signature": "class UserAssetCache",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "add_asset_from_dict",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 164,
+        "end_line": 178,
+        "signature": "add_asset_from_dict(self, asset_data)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_asset",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 180,
+        "end_line": 181,
+        "signature": "get_asset(self, path)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_stats",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "start_line": 183,
+        "end_line": 189,
+        "signature": "get_stats(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AssetCaptionGenerator",
+        "kind": "class",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 18,
+        "end_line": 924,
+        "signature": "class AssetCaptionGenerator",
+        "docstring": "3D资产描述生成服务",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 21,
+        "end_line": 26,
+        "signature": "__init__(self, config)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "is_loaded",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 29,
+        "end_line": 31,
+        "signature": "is_loaded(self)",
+        "docstring": "检查模型是否已加载",
+        "module": "CloudServer"
+      },
+      {
+        "name": "load_model",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 33,
+        "end_line": 64,
+        "signature": "async load_model(self)",
+        "docstring": "加载Qwen3-VL模型",
+        "module": "CloudServer"
+      },
+      {
+        "name": "unload_model",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 66,
+        "end_line": 87,
+        "signature": "async unload_model(self)",
+        "docstring": "卸载模型并释放显存",
+        "module": "CloudServer"
+      },
+      {
+        "name": "extract_image_from_messages",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 89,
+        "end_line": 100,
+        "signature": "extract_image_from_messages(self, messages)",
+        "docstring": "从消息中提取base64图像数据",
+        "module": "CloudServer"
+      },
+      {
+        "name": "extract_images_from_messages",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 102,
+        "end_line": 115,
+        "signature": "extract_images_from_messages(self, messages)",
+        "docstring": "从消息中提取所有base64图像数据",
+        "module": "CloudServer"
+      },
+      {
+        "name": "extract_frames_from_gif",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 117,
+        "end_line": 119,
+        "signature": "async extract_frames_from_gif(self, base64_gif)",
+        "docstring": "从GIF中提取帧",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_asset_description",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 121,
+        "end_line": 136,
+        "signature": "async generate_asset_description(self, base64_image, filename, max_tokens, temperature)",
+        "docstring": "生成3D资产描述（异步，串行执行，不阻塞主线程）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_generate_asset_description_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 138,
+        "end_line": 214,
+        "signature": "_generate_asset_description_sync(self, base64_image, filename, max_tokens, temperature)",
+        "docstring": "生成3D资产描述（同步实现）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_text_response",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 216,
+        "end_line": 229,
+        "signature": "async generate_text_response(self, prompt, max_tokens, temperature)",
+        "docstring": "生成纯文本响应（异步，串行执行，用于查询分析等）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_generate_text_response_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 231,
+        "end_line": 270,
+        "signature": "_generate_text_response_sync(self, prompt, max_tokens, temperature)",
+        "docstring": "生成纯文本响应（同步实现）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_anim_sequence_description",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 272,
+        "end_line": 287,
+        "signature": "async generate_anim_sequence_description(self, base64_images, filename, max_tokens, temperature)",
+        "docstring": "生成动画序列描述（异步，串行执行，不阻塞主线程）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_generate_anim_sequence_description_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 289,
+        "end_line": 366,
+        "signature": "_generate_anim_sequence_description_sync(self, base64_images, filename, max_tokens, temperature)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_get_anim_literal_from_filename",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 371,
+        "end_line": 411,
+        "signature": "_get_anim_literal_from_filename(self, filename)",
+        "docstring": "从文件名中获取Literal",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_niagara_system_description",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 413,
+        "end_line": 428,
+        "signature": "async generate_niagara_system_description(self, base64_images, filename, max_tokens, temperature)",
+        "docstring": "生成Niagara系统描述（异步，串行执行，不阻塞主线程）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_generate_niagara_system_description_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 430,
+        "end_line": 511,
+        "signature": "_generate_niagara_system_description_sync(self, base64_images, filename, max_tokens, temperature)",
+        "docstring": "生成Niagara系统描述（同步实现）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_get_niagara_content_from_filename",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 513,
+        "end_line": 558,
+        "signature": "_get_niagara_content_from_filename(self, filepath)",
+        "docstring": "从文件名中获取Content",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_chat_response",
+        "kind": "async_function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 560,
+        "end_line": 572,
+        "signature": "async generate_chat_response(self, messages, max_tokens, temperature)",
+        "docstring": "生成聊天响应（异步）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_generate_chat_response_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 574,
+        "end_line": 666,
+        "signature": "_generate_chat_response_sync(self, messages, max_tokens, temperature)",
+        "docstring": "生成聊天响应（同步实现）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "parse_description_response",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 668,
+        "end_line": 742,
+        "signature": "parse_description_response(self, response)",
+        "docstring": "解析模型响应为结构化描述\n支持两种格式：\n1. 自然语言格式\n2. JSON格式（向后兼容）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_parse_natural_language_description",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 744,
+        "end_line": 816,
+        "signature": "_parse_natural_language_description(self, response_text)",
+        "docstring": "解析自然语言格式的资产描述\n\n期望格式：\nsubject: chair; seat; furniture\nliteral: red; wooden\nusage: seating; sitting\nstyle: modern; minimalist\nscene: dining room; indoor",
+        "module": "CloudServer"
+      },
+      {
+        "name": "parse_anim_sequence_response",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 818,
+        "end_line": 853,
+        "signature": "parse_anim_sequence_response(self, response)",
+        "docstring": "参考parse_static_mesh_response，解析模型响应为结构化描述",
+        "module": "CloudServer"
+      },
+      {
+        "name": "parse_niagara_system_response",
+        "kind": "function",
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "start_line": 855,
+        "end_line": 924,
+        "signature": "parse_niagara_system_response(self, response)",
+        "docstring": "解析模型响应为结构化描述\n\n期望格式：\nsubject: 金色光环/金色粒子\ncategory: 持续的\ncharacter_usage: 能量蓄力/施放技能/传送启动\nscene_usage: 场景传送门/能量核心运作/科幻装置启动\nmovement: none\n\n返回格式：\n{\n    \"subject\": [\"金色光环\", \"金色粒子\"],\n    \"category\": \"持续的\",\n    \"character_usage\": [\"能量蓄力\", \"施放技能\", \"传送启动\"],\n    \"scene_usage\": [\"场景传送门\", \"能量核心运作\", \"科幻装置启动\"],\n    \"movement\": None\n}",
+        "module": "CloudServer"
+      },
+      {
+        "name": "TaskQueue",
+        "kind": "class",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 32,
+        "end_line": 149,
+        "signature": "class TaskQueue",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 33,
+        "end_line": 41,
+        "signature": "__init__(self, max_size)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "put",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 43,
+        "end_line": 57,
+        "signature": "put(self, task)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 59,
+        "end_line": 77,
+        "signature": "get(self, timeout)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "update_task_status",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 79,
+        "end_line": 95,
+        "signature": "update_task_status(self, task_id, status, error_message)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_task",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 97,
+        "end_line": 99,
+        "signature": "get_task(self, task_id)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_task_event",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 101,
+        "end_line": 104,
+        "signature": "get_task_event(self, task_id)",
+        "docstring": "获取任务完成事件",
+        "module": "CloudServer"
+      },
+      {
+        "name": "remove_task",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 106,
+        "end_line": 122,
+        "signature": "remove_task(self, task_id)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_stats",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 124,
+        "end_line": 149,
+        "signature": "get_stats(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AsyncTaskManager",
+        "kind": "class",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 152,
+        "end_line": 330,
+        "signature": "class AsyncTaskManager",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 153,
+        "end_line": 167,
+        "signature": "__init__(self, max_queue_size, max_concurrent_tasks)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "register_executor",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 169,
+        "end_line": 170,
+        "signature": "register_executor(self, executor)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "start",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 172,
+        "end_line": 173,
+        "signature": "start(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "stop",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 175,
+        "end_line": 176,
+        "signature": "stop(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "is_running",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 178,
+        "end_line": 179,
+        "signature": "is_running(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_stats",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 181,
+        "end_line": 182,
+        "signature": "get_stats(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "submit_task",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 184,
+        "end_line": 189,
+        "signature": "submit_task(self, task, callback)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_next_task",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 191,
+        "end_line": 192,
+        "signature": "get_next_task(self, timeout)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "complete_task",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 194,
+        "end_line": 208,
+        "signature": "complete_task(self, task_id, result)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "register_result_callback",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 210,
+        "end_line": 212,
+        "signature": "register_result_callback(self, task_id, callback)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_task_status",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 214,
+        "end_line": 216,
+        "signature": "get_task_status(self, task_id)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "cancel_task",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 218,
+        "end_line": 224,
+        "signature": "cancel_task(self, task_id)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_queue_stats",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 226,
+        "end_line": 227,
+        "signature": "get_queue_stats(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "wait_for_task",
+        "kind": "async_function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 229,
+        "end_line": 272,
+        "signature": "async wait_for_task(self, task_id, timeout)",
+        "docstring": "等待任务完成（异步版本）\n\n注意：threading.Event.wait() 的行为：\n- 如果 event 已经被 set()，wait() 会立即返回 True\n- 即使 set() 在 wait() 之前调用，wait() 也能正确返回\n- 因此不存在\"错过信号\"的问题",
+        "module": "CloudServer"
+      },
+      {
+        "name": "wait_for_task_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 274,
+        "end_line": 317,
+        "signature": "wait_for_task_sync(self, task_id, timeout)",
+        "docstring": "等待任务完成（同步版本）\n\n注意：threading.Event.wait() 的行为：\n- 如果 event 已经被 set()，wait() 会立即返回 True\n- 即使 set() 在 wait() 之前调用，wait() 也能正确返回\n- 因此不存在\"错过信号\"的问题",
+        "module": "CloudServer"
+      },
+      {
+        "name": "cleanup_completed_tasks",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 319,
+        "end_line": 330,
+        "signature": "cleanup_completed_tasks(self, max_age_hours)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "create_task_system",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 335,
+        "end_line": 373,
+        "signature": "create_task_system(asset_caption_generator, query_analyzer, text_encoder, asset_cache_manager)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_async_task_manager",
+        "kind": "function",
+        "file": "CloudServer/Base/async_task_manager.py",
+        "start_line": 375,
+        "end_line": 376,
+        "signature": "get_async_task_manager()",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "ResponseRetCode",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 11,
+        "end_line": 21,
+        "signature": "class ResponseRetCode(Enum)",
+        "docstring": "响应返回码",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 19,
+        "end_line": 21,
+        "signature": "__init__(self, code, msg)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "make_response_codes",
+        "kind": "function",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 24,
+        "end_line": 30,
+        "signature": "make_response_codes(ret, data)",
+        "docstring": "生成响应代码",
+        "module": "CloudServer"
+      },
+      {
+        "name": "InputType",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 33,
+        "end_line": 36,
+        "signature": "class InputType(Enum)",
+        "docstring": "输入类型枚举",
+        "module": "CloudServer"
+      },
+      {
+        "name": "ModelConfig",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 40,
+        "end_line": 44,
+        "signature": "class ModelConfig",
+        "docstring": "模型配置",
+        "module": "CloudServer"
+      },
+      {
+        "name": "ImageUrlContent",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 47,
+        "end_line": 50,
+        "signature": "class ImageUrlContent(BaseModel)",
+        "docstring": "图片URL内容",
+        "module": "CloudServer"
+      },
+      {
+        "name": "TextContent",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 53,
+        "end_line": 56,
+        "signature": "class TextContent(BaseModel)",
+        "docstring": "文本内容",
+        "module": "CloudServer"
+      },
+      {
+        "name": "ImagesContent",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 58,
+        "end_line": 60,
+        "signature": "class ImagesContent(BaseModel)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "ChatMessage",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 62,
+        "end_line": 65,
+        "signature": "class ChatMessage(BaseModel)",
+        "docstring": "聊天消息",
+        "module": "CloudServer"
+      },
+      {
+        "name": "QueryMessage",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 67,
+        "end_line": 75,
+        "signature": "class QueryMessage(BaseModel)",
+        "docstring": "查询消息",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AssetCaptionRequest",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 78,
+        "end_line": 100,
+        "signature": "class AssetCaptionRequest(BaseModel)",
+        "docstring": "资产描述请求",
+        "module": "CloudServer"
+      },
+      {
+        "name": "AssetDescription",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 103,
+        "end_line": 110,
+        "signature": "class AssetDescription(BaseModel)",
+        "docstring": "资产描述结构",
+        "module": "CloudServer"
+      },
+      {
+        "name": "UpdateUserAssetIndexRequest",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 119,
+        "end_line": 122,
+        "signature": "class UpdateUserAssetIndexRequest(BaseModel)",
+        "docstring": "更新用户资产索引请求",
+        "module": "CloudServer"
+      },
+      {
+        "name": "UpdateUserAssetIndexResponse",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 124,
+        "end_line": 127,
+        "signature": "class UpdateUserAssetIndexResponse(BaseModel)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "QueryUpdateAssetIndexProgressRequest",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 129,
+        "end_line": 131,
+        "signature": "class QueryUpdateAssetIndexProgressRequest(BaseModel)",
+        "docstring": "查询用户资产索引更新进度请求",
+        "module": "CloudServer"
+      },
+      {
+        "name": "QueryUpdateAssetIndexProgressResponse",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 133,
+        "end_line": 137,
+        "signature": "class QueryUpdateAssetIndexProgressResponse(BaseModel)",
+        "docstring": "查询用户资产索引更新进度响应",
+        "module": "CloudServer"
+      },
+      {
+        "name": "SearchUserAssetRequest",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 139,
+        "end_line": 143,
+        "signature": "class SearchUserAssetRequest(BaseModel)",
+        "docstring": "搜索用户资产请求",
+        "module": "CloudServer"
+      },
+      {
+        "name": "SearchUserAssetResponse",
+        "kind": "class",
+        "file": "CloudServer/Base/base_models.py",
+        "start_line": 145,
+        "end_line": 149,
+        "signature": "class SearchUserAssetResponse(BaseModel)",
+        "docstring": "搜索用户资产响应",
+        "module": "CloudServer"
+      },
+      {
+        "name": "Reranker",
+        "kind": "class",
+        "file": "CloudServer/Base/bge_reranker.py",
+        "start_line": 6,
+        "end_line": 197,
+        "signature": "class Reranker",
+        "docstring": "一个封装了BAAI/bge-reranker-v2-m3模型的重排服务类。\n\n该类在初始化时加载模型到指定设备（优先使用GPU），并提供一个 rerank 方法\n用于对输入的文档列表根据与查询的相关性进行重排序。",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/bge_reranker.py",
+        "start_line": 14,
+        "end_line": 25,
+        "signature": "__init__(self, model_name)",
+        "docstring": "初始化 Reranker 类，加载模型。\n\n:param model_name: 要加载的 Hugging Face 模型名称。",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_format_document_old",
+        "kind": "function",
+        "file": "CloudServer/Base/bge_reranker.py",
+        "start_line": 27,
+        "end_line": 58,
+        "signature": "_format_document_old(self, doc_json)",
+        "docstring": "将结构化的JSON内容转换为单一的文本字符串，用于模型输入。\n动态处理所有不为null的key。\n\n:param doc_json: 单个文档的字典对象。\n:return: 拼接后的文本字符串。",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_format_document",
+        "kind": "function",
+        "file": "CloudServer/Base/bge_reranker.py",
+        "start_line": 60,
+        "end_line": 145,
+        "signature": "_format_document(self, doc_json)",
+        "docstring": "将结构化的JSON内容转换为自然的中文段落，用于模型输入。\n\n:param doc_json: 单个文档的字典对象。\n:return: 组织好的中文段落。",
+        "module": "CloudServer"
+      },
+      {
+        "name": "rerank",
+        "kind": "function",
+        "file": "CloudServer/Base/bge_reranker.py",
+        "start_line": 147,
+        "end_line": 197,
+        "signature": "rerank(self, query, descriptions, top_k)",
+        "docstring": "对外暴露的重排接口。\n\n:param query: 用户的查询字符串。\n:param descriptions: 粗排返回的文档列表，每个文档是一个JSON字符串。\n:param top_k: 需要返回的排名最靠前的结果数量。\n:return: 重排并截取后的文档JSON字符串列表。",
+        "module": "CloudServer"
+      },
+      {
+        "name": "UnifiedIndexBuilder",
+        "kind": "class",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 18,
+        "end_line": 279,
+        "signature": "class UnifiedIndexBuilder",
+        "docstring": "统一的FAISS索引构建器 - 支持五个维度",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 21,
+        "end_line": 63,
+        "signature": "__init__(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "parse_unified_descriptions",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 65,
+        "end_line": 140,
+        "signature": "parse_unified_descriptions(self, username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "build_dimensional_data",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 142,
+        "end_line": 182,
+        "signature": "build_dimensional_data(self, descriptions)",
+        "docstring": "构建五维度数据",
+        "module": "CloudServer"
+      },
+      {
+        "name": "build_unified_index",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 184,
+        "end_line": 233,
+        "signature": "build_unified_index(self, username, index_type)",
+        "docstring": "构建统一的索引",
+        "module": "CloudServer"
+      },
+      {
+        "name": "build_faiss_index",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 235,
+        "end_line": 250,
+        "signature": "build_faiss_index(self, embeddings, index_type)",
+        "docstring": "构建单个FAISS索引",
+        "module": "CloudServer"
+      },
+      {
+        "name": "save_index",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 252,
+        "end_line": 279,
+        "signature": "save_index(self, output_dir)",
+        "docstring": "保存五维度索引和元数据",
+        "module": "CloudServer"
+      },
+      {
+        "name": "build_unified_index",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 282,
+        "end_line": 299,
+        "signature": "build_unified_index(username, index_dir)",
+        "docstring": "构建统一索引的主函数，调用UnifiedIndexBuilder类中的build_unified_index方法",
+        "module": "CloudServer"
+      },
+      {
+        "name": "build_index_direct",
+        "kind": "function",
+        "file": "CloudServer/Base/caption2index.py",
+        "start_line": 302,
+        "end_line": 328,
+        "signature": "build_index_direct(username)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_store_root_path",
+        "kind": "function",
+        "file": "CloudServer/Base/db_config.py",
+        "start_line": 4,
+        "end_line": 6,
+        "signature": "get_user_store_root_path(username)",
+        "docstring": "获取用户存储根路径",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_desc_dir_path",
+        "kind": "function",
+        "file": "CloudServer/Base/db_config.py",
+        "start_line": 8,
+        "end_line": 10,
+        "signature": "get_user_desc_dir_path(username)",
+        "docstring": "获取用户描述目录路径",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_mesh_file_path",
+        "kind": "function",
+        "file": "CloudServer/Base/db_config.py",
+        "start_line": 12,
+        "end_line": 14,
+        "signature": "get_user_mesh_file_path(username)",
+        "docstring": "获取用户网格文件路径",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_user_index_dir_path",
+        "kind": "function",
+        "file": "CloudServer/Base/db_config.py",
+        "start_line": 16,
+        "end_line": 18,
+        "signature": "get_user_index_dir_path(username)",
+        "docstring": "获取用户索引目录路径",
+        "module": "CloudServer"
+      },
+      {
+        "name": "DownloadUserAssetDescExecutor",
+        "kind": "class",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 19,
+        "end_line": 151,
+        "signature": "class DownloadUserAssetDescExecutor(TaskExecutor)",
+        "docstring": "下载用户资产描述任务执行器",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 22,
+        "end_line": 23,
+        "signature": "__init__(self, asset_cache_manager)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_task_type",
+        "kind": "function",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 25,
+        "end_line": 26,
+        "signature": "get_task_type(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "is_async",
+        "kind": "function",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 28,
+        "end_line": 29,
+        "signature": "is_async(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "execute_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 31,
+        "end_line": 32,
+        "signature": "execute_sync(self, task)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "execute_async",
+        "kind": "async_function",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 34,
+        "end_line": 56,
+        "signature": "async execute_async(self, task)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_download_assets",
+        "kind": "async_function",
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "start_line": 58,
+        "end_line": 151,
+        "signature": "async _download_assets(self, user_id, depot_id)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "GenerateAssetDescriptionExecutor",
+        "kind": "class",
+        "file": "CloudServer/Base/generate_asset_description_executor.py",
+        "start_line": 16,
+        "end_line": 90,
+        "signature": "class GenerateAssetDescriptionExecutor(TaskExecutor)",
+        "docstring": "生成资产描述任务执行器",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/generate_asset_description_executor.py",
+        "start_line": 19,
+        "end_line": 21,
+        "signature": "__init__(self, asset_caption_generator, text_encoder)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "get_task_type",
+        "kind": "function",
+        "file": "CloudServer/Base/generate_asset_description_executor.py",
+        "start_line": 23,
+        "end_line": 24,
+        "signature": "get_task_type(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "is_async",
+        "kind": "function",
+        "file": "CloudServer/Base/generate_asset_description_executor.py",
+        "start_line": 26,
+        "end_line": 27,
+        "signature": "is_async(self)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "execute_async",
+        "kind": "async_function",
+        "file": "CloudServer/Base/generate_asset_description_executor.py",
+        "start_line": 29,
+        "end_line": 87,
+        "signature": "async execute_async(self, task)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "execute_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/generate_asset_description_executor.py",
+        "start_line": 89,
+        "end_line": 90,
+        "signature": "execute_sync(self, task)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "MockAssetCaptionGenerator",
+        "kind": "class",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 15,
+        "end_line": 205,
+        "signature": "class MockAssetCaptionGenerator",
+        "docstring": "Mock 3D资产描述生成服务（用于测试）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "__init__",
+        "kind": "function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 18,
+        "end_line": 23,
+        "signature": "__init__(self, config)",
+        "docstring": "",
+        "module": "CloudServer"
+      },
+      {
+        "name": "load_model",
+        "kind": "async_function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 25,
+        "end_line": 31,
+        "signature": "async load_model(self)",
+        "docstring": "模拟加载模型",
+        "module": "CloudServer"
+      },
+      {
+        "name": "unload_model",
+        "kind": "async_function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 33,
+        "end_line": 38,
+        "signature": "async unload_model(self)",
+        "docstring": "模拟卸载模型",
+        "module": "CloudServer"
+      },
+      {
+        "name": "extract_image_from_messages",
+        "kind": "function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 40,
+        "end_line": 51,
+        "signature": "extract_image_from_messages(self, messages)",
+        "docstring": "从消息中提取base64图像数据",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_asset_description",
+        "kind": "async_function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 53,
+        "end_line": 68,
+        "signature": "async generate_asset_description(self, base64_image, filename, max_tokens, temperature)",
+        "docstring": "生成 Mock 3D资产描述（异步，串行执行）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "_generate_asset_description_sync",
+        "kind": "function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 70,
+        "end_line": 95,
+        "signature": "_generate_asset_description_sync(self, base64_image, filename, max_tokens, temperature)",
+        "docstring": "生成 Mock 3D资产描述（同步实现）",
+        "module": "CloudServer"
+      },
+      {
+        "name": "generate_text_response",
+        "kind": "async_function",
+        "file": "CloudServer/Base/mock_asset_caption_generator.py",
+        "start_line": 97,
+        "end_line": 110,
+        "signature": "async generate_text_response(self, prompt, max_tokens, temperature)",
+        "docstring": "生成 Mock 文本响应（异步，串行执行）",
+        "module": "CloudServer"
+      }
+    ],
+    "routes": [
+      {
+        "method": "POST",
+        "path": "/chat/completions",
+        "function": "chat_completions",
+        "file": "CloudServer/cloud_server.py",
+        "line": 127,
+        "tags": [],
+        "summary": "",
+        "module": "CloudServer"
+      },
+      {
+        "method": "POST",
+        "path": "/otas/UpdateAssetIndex",
+        "function": "update_user_asset_index",
+        "file": "CloudServer/cloud_server.py",
+        "line": 180,
+        "tags": [],
+        "summary": "",
+        "module": "CloudServer"
+      },
+      {
+        "method": "POST",
+        "path": "/otas/QueryUpdateAssetIndexProgress",
+        "function": "query_update_asset_index_progress",
+        "file": "CloudServer/cloud_server.py",
+        "line": 201,
+        "tags": [],
+        "summary": "",
+        "module": "CloudServer"
+      },
+      {
+        "method": "POST",
+        "path": "/otas/SearchUserAsset",
+        "function": "search_user_asset",
+        "file": "CloudServer/cloud_server.py",
+        "line": 225,
+        "tags": [],
+        "summary": "",
+        "module": "CloudServer"
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "function": "health_check",
+        "file": "CloudServer/cloud_server.py",
+        "line": 287,
+        "tags": [],
+        "summary": "",
+        "module": "CloudServer"
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "function": "root",
+        "file": "CloudServer/cloud_server.py",
+        "line": 293,
+        "tags": [],
+        "summary": "",
+        "module": "CloudServer"
+      }
+    ],
+    "imports": [
+      {
+        "file": "CloudServer/Base/SingletonMeta.py",
+        "module": "CloudServer",
+        "imported": "threading",
+        "line": 1
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".SingletonMeta.*",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".base_models.*",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".prompt_templates.*",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".settings.*",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".mock_asset_caption_generator.MockAssetCaptionGenerator",
+        "line": 9
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".asset_caption_generator.AssetCaptionGenerator",
+        "line": 10
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".query_analyzer.QueryAnalyzer",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".text_encoder.*",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".task_models.*",
+        "line": 14
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".async_task_manager.*",
+        "line": 15
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".task_processor.*",
+        "line": 16
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_models.*",
+        "line": 17
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_manager.*",
+        "line": 18
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".download_user_asset_desc_executor.*",
+        "line": 19
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".generate_asset_description_executor.*",
+        "line": 20
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".update_asset_index_executor.*",
+        "line": 21
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".search_user_asset_executor.*",
+        "line": 22
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".caption2index.*",
+        "line": 23
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".bge_reranker.*",
+        "line": 24
+      },
+      {
+        "file": "CloudServer/Base/__init__.py",
+        "module": "CloudServer",
+        "imported": ".qwen_reranker.*",
+        "line": 25
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "os",
+        "line": 3
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "json",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Dict",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Optional",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Union",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_models.AnimSequenceAsset",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_models.BlueprintAsset",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_models.StaticMeshAsset",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_models.UserAssetCache",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": ".SingletonMeta.SingletonMeta",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_manager.py",
+        "module": "CloudServer",
+        "imported": "..settings",
+        "line": 9
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "typing.Dict",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "typing.List",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "typing.Optional",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "dataclasses.asdict",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "dataclasses.dataclass",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "dataclasses.field",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "json",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/asset_cache_models.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 176
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "json",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "asyncio",
+        "line": 9
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "torch",
+        "line": 10
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "typing.Dict",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "typing.List",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "typing.Optional",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "typing.Tuple",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "transformers.AutoProcessor",
+        "line": 12
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "transformers.Qwen2_5_VLForConditionalGeneration",
+        "line": 12
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "transformers.Qwen3VLForConditionalGeneration",
+        "line": 12
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "qwen_vl_utils.process_vision_info",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": ".SingletonMeta.SingletonMeta",
+        "line": 14
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "..AssetDescription",
+        "line": 16
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "..ChatMessage",
+        "line": 16
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "..ModelConfig",
+        "line": 16
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "..PromptTemplates",
+        "line": 16
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 212
+      },
+      {
+        "file": "CloudServer/Base/asset_caption_generator.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 664
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "asyncio",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "threading",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "time",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "collections.defaultdict",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "collections.deque",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Any",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Callable",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Dict",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.List",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "typing.Optional",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "concurrent.futures.ThreadPoolExecutor",
+        "line": 9
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "logging",
+        "line": 10
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "datetime.datetime",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "datetime.timedelta",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".task_models.BaseTask",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".task_models.TaskPriority",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".task_models.TaskQueueStats",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".task_models.TaskResult",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".task_models.TaskStatus",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".SingletonMeta.SingletonMeta",
+        "line": 16
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".task_processor.TaskProcessor",
+        "line": 18
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".download_user_asset_desc_executor.DownloadUserAssetDescExecutor",
+        "line": 19
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".generate_asset_description_executor.GenerateAssetDescriptionExecutor",
+        "line": 20
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".update_asset_index_executor.UpdateAssetIndexExecutor",
+        "line": 21
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".search_user_asset_executor.SearchUserAssetExecutor",
+        "line": 22
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_manager.AssetCacheManager",
+        "line": 23
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".asset_caption_generator.AssetCaptionGenerator",
+        "line": 24
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": ".text_encoder.TextEncoder",
+        "line": 25
+      },
+      {
+        "file": "CloudServer/Base/async_task_manager.py",
+        "module": "CloudServer",
+        "imported": "datetime.datetime",
+        "line": 89
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "torch",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "enum.Enum",
+        "line": 5
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "typing.List",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "typing.Literal",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "typing.Optional",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "typing.Union",
+        "line": 6
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "dataclasses.dataclass",
+        "line": 7
+      },
+      {
+        "file": "CloudServer/Base/base_models.py",
+        "module": "CloudServer",
+        "imported": "pydantic.BaseModel",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/bge_reranker.py",
+        "module": "CloudServer",
+        "imported": "torch",
+        "line": 1
+      },
+      {
+        "file": "CloudServer/Base/bge_reranker.py",
+        "module": "CloudServer",
+        "imported": "sentence_transformers.cross_encoder.CrossEncoder",
+        "line": 2
+      },
+      {
+        "file": "CloudServer/Base/bge_reranker.py",
+        "module": "CloudServer",
+        "imported": "typing.Any",
+        "line": 3
+      },
+      {
+        "file": "CloudServer/Base/bge_reranker.py",
+        "module": "CloudServer",
+        "imported": "typing.Dict",
+        "line": 3
+      },
+      {
+        "file": "CloudServer/Base/bge_reranker.py",
+        "module": "CloudServer",
+        "imported": "typing.List",
+        "line": 3
+      },
+      {
+        "file": "CloudServer/Base/bge_reranker.py",
+        "module": "CloudServer",
+        "imported": "json",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "json",
+        "line": 8
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "sys",
+        "line": 9
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "numpy",
+        "line": 10
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "faiss",
+        "line": 11
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "pathlib.Path",
+        "line": 12
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "typing.Dict",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "typing.List",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "typing.Tuple",
+        "line": 13
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "..settings",
+        "line": 15
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_manager.AssetCacheManager",
+        "line": 70
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 137
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 290
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": ".asset_cache_manager.AssetCacheManager",
+        "line": 305
+      },
+      {
+        "file": "CloudServer/Base/caption2index.py",
+        "module": "CloudServer",
+        "imported": "traceback",
+        "line": 326
+      },
+      {
+        "file": "CloudServer/Base/db_config.py",
+        "module": "CloudServer",
+        "imported": "os",
+        "line": 1
+      },
+      {
+        "file": "CloudServer/Base/db_config.py",
+        "module": "CloudServer",
+        "imported": "..settings",
+        "line": 2
+      },
+      {
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "module": "CloudServer",
+        "imported": "time",
+        "line": 4
+      },
+      {
+        "file": "CloudServer/Base/download_user_asset_desc_executor.py",
+        "module": "CloudServer",
+        "imported": "asyncio",
+        "line": 5
+      }
+    ],
+    "truncated": {
+      "files": false,
+      "symbols": true,
+      "routes": false,
+      "imports": true
+    }
+  }
+}

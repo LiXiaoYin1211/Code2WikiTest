@@ -1,0 +1,87 @@
+{
+  "root": "C:\\Users\\hynnzhang\\Desktop\\CodeTest",
+  "output_dir": "C:\\Users\\hynnzhang\\Desktop\\CodeTest\\Docs",
+  "intermediate_dir": "C:\\Users\\hynnzhang\\Desktop\\CodeTest\\Docs\\intermediate",
+  "final_dir": "C:\\Users\\hynnzhang\\Desktop\\CodeTest\\Docs\\final",
+  "final_doc": "C:\\Users\\hynnzhang\\Desktop\\CodeTest\\Docs\\final\\repository_analysis.md",
+  "llm": {
+    "enabled": true,
+    "status": "generated",
+    "prompt_version": "code2doc-mvp-v2-final-doc"
+  },
+  "quality": {
+    "passed": true,
+    "average_score": 100.0,
+    "documents_checked": 6,
+    "missing_required_documents": [],
+    "total_issues": 0,
+    "results": [
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/api_reference.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/architecture.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/dependencies.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/index.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/modules/CloudServer.md",
+        "score": 100,
+        "issues": []
+      },
+      {
+        "path": "C:/Users/hynnzhang/Desktop/CodeTest/Docs/final/repository_analysis.md",
+        "score": 100,
+        "issues": []
+      }
+    ]
+  },
+  "wiki": {
+    "wiki_dir": "C:\\Users\\hynnzhang\\Desktop\\CodeTest\\Docs\\wiki",
+    "wiki_plan": "C:\\Users\\hynnzhang\\Desktop\\CodeTest\\Docs\\intermediate\\metadata\\wiki_plan.json",
+    "pages": [
+      {
+        "page_id": "overview",
+        "path": "overview.md",
+        "status": "generated"
+      },
+      {
+        "page_id": "architecture",
+        "path": "architecture.md",
+        "status": "generated"
+      },
+      {
+        "page_id": "api",
+        "path": "api/index.md",
+        "status": "generated"
+      },
+      {
+        "page_id": "dependencies",
+        "path": "dependencies.md",
+        "status": "generated"
+      },
+      {
+        "page_id": "function_refs",
+        "path": "function_refs.md",
+        "status": "generated"
+      },
+      {
+        "page_id": "module_CloudServer",
+        "path": "modules/CloudServer.md",
+        "status": "generated"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "repo_profile": {
+    "prompt_version": "code2doc-mvp-v2-final-doc",
+    "root": "C:\\Users\\hynnzhang\\Desktop\\CodeTest",
+    "tech_stack": [
+      "FastAPI",
+      "Pydantic",
+      "Python"
+    ],
+    "entry_candidates": [
+      "CloudServer/cloud_server.py"
+    ],
+    "test_commands": [
+      "python -m pytest"
+    ],
+    "module_summary": {
+      "CloudServer": {
+        "files": 28,
+        "symbols": 327,
+        "routes": 6,
+        "tests": 1
+      }
+    },
+    "counts": {
+      "files": 28,
+      "symbols": 327,
+      "routes": 6,
+      "imports": 318,
+      "function_refs": 2104
+    },
+    "truncated": {
+      "files": false,
+      "symbols": true,
+      "routes": false,
+      "imports": true
+    },
+    "guardrails": [
+      "Use only this structured intermediate result as evidence.",
+      "Cite file paths, line numbers, route paths, symbols, or imports for key claims.",
+      "Write evidence-insufficient statements when the metadata cannot support a conclusion."
+    ]
+  },
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/chat/completions",
+      "function": "chat_completions",
+      "file": "CloudServer/cloud_server.py",
+      "line": 127,
+      "tags": [],
+      "summary": "",
+      "module": "CloudServer"
+    },
+    {
+      "method": "POST",
+      "path": "/otas/UpdateAssetIndex",
+      "function": "update_user_asset_index",
+      "file": "CloudServer/cloud_server.py",
+      "line": 180,
+      "tags": [],
+      "summary": "",
+      "module": "CloudServer"
+    },
+    {
+      "method": "POST",
+      "path": "/otas/QueryUpdateAssetIndexProgress",
+      "function": "query_update_asset_index_progress",
+      "file": "CloudServer/cloud_server.py",
+      "line": 201,
+      "tags": [],
+      "summary": "",
+      "module": "CloudServer"
+    },
+    {
+      "method": "POST",
+      "path": "/otas/SearchUserAsset",
+      "function": "search_user_asset",
+      "file": "CloudServer/cloud_server.py",
+      "line": 225,
+      "tags": [],
+      "summary": "",
+      "module": "CloudServer"
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "function": "health_check",
+      "file": "CloudServer/cloud_server.py",
+      "line": 287,
+      "tags": [],
+      "summary": "",
+      "module": "CloudServer"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "function": "root",
+      "file": "CloudServer/cloud_server.py",
+      "line": 293,
+      "tags": [],
+      "summary": "",
+      "module": "CloudServer"
+    }
+  ],
+  "truncated": {
+    "routes": false
+  }
+}
